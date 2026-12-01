@@ -1,0 +1,42 @@
+{
+	"format_version": 2,
+	"metadata": {
+		"authors": [
+			"§l§eDtA_MC"
+		],
+		"generated_with": {
+			"bridge": [
+				"2.7.22"
+			],
+			"dash": [
+				"github:bridge-core/dash-compiler#8fa35c73292f6382747d0f411fca26431a6d2c8e"
+			]
+		}
+	},
+	"header": {
+		"name": "§eLucky One block §cAdd-ON",
+		"description": "no description just enjoy",
+		"min_engine_version": [
+			1,
+			21,
+			0
+		],
+		"uuid": "3fd562e6-3ab3-4c1e-94c4-6faab38d2e48",
+		"version": [
+			1,
+			0,
+			15
+		]
+	},
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "3f404d8b-1fbc-4311-b0ef-4435ab49f02e",
+			"version": [
+				1,
+				0,
+				15
+			]
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "Pack that increases damage of TNT Minecart like in Minecraft Java.",
+        "name": "BladeX TNT Minecart Buff",
+        "uuid": "53c94efe-89bd-4eff-bc26-40a362dd442f",
+        "version": [ 1, 0, 0 ],
+        "min_engine_version": [1, 20, 0]
+    },
+    "modules": [
+        {
+            "description": "Pack that increases damage of TNT Minecart like in Minecraft Java.",
+            "type": "data",
+            "uuid": "14575e5f-0f33-4b37-ae6c-25b23b2bb063",
+            "version": [1, 0, 0],
+            "entry": "scripts/main.js"
+        }
+    ],
+   "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.10.0"
+    }
+  ]
+}

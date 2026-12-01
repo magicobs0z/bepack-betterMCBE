@@ -1,6 +1,0 @@
-{
-    "name": "FastMiner",
-    "entry": "FastMiner.dll",
-    "version": "0.21.1",
-    "type": "native"
-}
