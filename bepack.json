@@ -1,15 +1,29 @@
 {
-  "schema_version": 2,
-  "id": "example.my-pack",
-  "name": "BePack V2 template",
   "author": {
-    "name": "Example Author"
+    "name": "magicgbs0z"
   },
   "description": "",
-  "version": "0.1.0",
-  "license": "CC0-1.0",
-  "mode": "standard",
-  "target": "windows",
   "game_version": "1.26.51.01",
-  "resources": []
+  "id": "workshop.pack-a03b9f8f71d747bc919a76515222773c",
+  "license": "MIT",
+  "loader": {
+    "id": "levilamina",
+    "version": "26.51.9"
+  },
+  "mode": "standard",
+  "name": "wa",
+  "repository": "https://github.com/magicobs0z/bepack-betterMCBE",
+  "resources": [
+    {
+      "path": "payload/BSL_v10.1.8.zip",
+      "type": "shader-pack"
+    },
+    {
+      "path": "payload/FastMiner",
+      "type": "native-mod"
+    }
+  ],
+  "schema_version": 2,
+  "target": "windows",
+  "version": "0.1.0"
 }
