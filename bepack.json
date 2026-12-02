@@ -30,9 +30,8 @@
       "type": "world"
     },
     {
-      "sha256": "36930fbfb2ae51196d1b79843f6afb37413988cc8f9686c3e3eb3199617ec00a",
-      "type": "native-mod",
-      "url": "https://github.com/amatouhake/Lamium/releases/download/v0.4.0/Lamium-0.4.0-client-windows-x64.zip"
+      "path": "payload/Lamium",
+      "type": "native-mod"
     },
     {
       "path": "payload/BladeX PvP Practice Map 1.3.2 (26'60)-0133a0be-dd53-43e2-806c-9248b5235555",
@@ -40,10 +39,6 @@
     },
     {
       "path": "payload/Solas-Shader-V3.9.zip",
-      "type": "shader-pack"
-    },
-    {
-      "path": "payload/superDuperVanilla.zip",
       "type": "shader-pack"
     },
     {
@@ -66,19 +61,9 @@
       "url": "https://edge.forgecdn.net/files/9859/455/Modern-Furniture-WE-14.5-BP.mcpack"
     },
     {
-      "sha256": "da0929b38f5fd99befaaa8cd141cbf60e1fad05b92d916d0eeeee7c79f86c0fd",
-      "type": "shader-pack",
-      "url": "https://edge.forgecdn.net/files/9255/112/photon_v1.4.zip"
-    },
-    {
       "sha256": "7bce6fa941e72066fb23d58a751b5afa37b95728a64ef5f2e94d60e6862753fa",
       "type": "resource-pack",
       "url": "https://edge.forgecdn.net/files/9859/460/Modern-Furniture-WE-14.5-RP.mcpack"
-    },
-    {
-      "sha256": "824504bc937f9570277c0a809f5059ae4a5fe70c413cf4459b6ccff4dfed7ebe",
-      "type": "shader-pack",
-      "url": "https://edge.forgecdn.net/files/8889/135/Sildur%27s%20Vibrant%20Shaders%20v2.02%20Extreme.zip"
     },
     {
       "sha256": "3fb3e7694c55a30436b9878109271b4e90abce291bd84589cf5c96bbc3d3373b",
@@ -88,5 +73,5 @@
   ],
   "schema_version": 2,
   "target": "windows",
-  "version": "0.1.9"
+  "version": "0.1.13"
 }
